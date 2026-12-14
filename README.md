@@ -61,7 +61,7 @@
 🔗 **One family** · Moonstone is the control room for a set of local-first tools:
 - [claude-code-local](https://github.com/nicedreamzapp/claude-code-local): the brain on your own machine.
 - [NarrateClaude](https://github.com/nicedreamzapp/NarrateClaude): ears and a voice.
-- [browser-agent](https://github.com/nicedreamzapp/browser-agent) and [browser-broker](https://github.com/nicedreamzapp/browser-broker): hands in your real browser.
+- [browser-agent](https://github.com/nicedreamzapp/browser-agent) and [browser-broker](https://github.com/nicedreamzapp/browser-agent/tree/main/broker): hands in your real browser.
 - [FiaOS](https://github.com/nicedreamzapp/FiaOS): any of your machines from a browser tab.
 - [claude-screen-to-phone](https://github.com/nicedreamzapp/claude-screen-to-phone): your sessions over iMessage.
 - [claude-failover](https://github.com/nicedreamzapp/claude-failover): keeps the work going when Claude runs out.
